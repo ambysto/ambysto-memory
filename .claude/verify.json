@@ -1,0 +1,7 @@
+{
+ "commands": [
+  "python3 -m unittest scripts/test_check.py scripts/test_wire.py",
+  "python3 scripts/check.py"
+ ],
+ "timeout_minutes": 10
+}
